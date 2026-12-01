@@ -8,9 +8,6 @@
     "energy-dial": "./src/cli.mjs",
     "kumbatio-energy-mcp": "./src/server.mjs"
   },
-  "scripts": {
-    "test": "node --test test/*.test.mjs"
-  },
   "engines": {
     "node": ">=22"
   }

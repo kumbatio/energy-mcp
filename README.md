@@ -134,13 +134,6 @@ node src/cli.mjs cycle   # step down one level (100 -> 75 -> 50 -> 25 -> 0 -> 10
 
 ## Development
 
-```bash
-npm test
-```
-
-The tests need nothing installed. They start the server over stdio and always use a temporary
-state file, so your own file is not touched.
-
 `src/energy-levels.mjs` holds the levels, the limits per level and the state-file rules, ported
 from [`@kumbatio/energy-system`](https://github.com/kumbatio/energy-system) 3.0.0 so that the
 server loads nothing from outside this folder. When those rules change there, they change here.
